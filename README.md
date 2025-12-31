@@ -74,6 +74,11 @@ git clone <repository-url>
 ```bash
 pip install -r requirements.txt
 ```
+3. Install models:
+```bash
+pip install gdown
+python scripts/download.py
+```
 ## Usage
 
 ### Basic Usage
